@@ -11,18 +11,15 @@
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,400..600&display=swap" rel="stylesheet">
 
 <style>
-/* ---------------------------------------------------------
-   Token system
---------------------------------------------------------- */
 :root{
-  --ink:        #0d1b2e;   /* night-sky base, from Starry Night */
-  --panel:      #142a45;   /* one step lighter, for framed surfaces */
+  --ink:        #0d1b2e;    
+  --panel:      #142a45;    
   --panel-line: rgba(237,230,211,.16);
-  --paper:      #ede6d3;   /* aged canvas, primary text */
-  --paper-dim:  #a9b3c4;   /* secondary text on --ink */
+  --paper:      #ede6d3;    
+  --paper-dim:  #a9b3c4;    
   --paper-dim-2:#8a93a6;
-  --gold:       #f0b429;   /* chrome yellow, Sunflowers */
-  --ochre:      #c98a3e;   /* wheat gold, secondary accent */
+  --gold:       #f0b429;    
+  --ochre:      #c98a3e;    
   --focus:      #f0b429;
 
   --serif:  'Fraunces', serif;
@@ -50,7 +47,6 @@ body{
             display: none;
         }
 
-/* generated paper grain — no external texture dependency */
 body::before{
   content:"";
   position:fixed;
@@ -77,9 +73,6 @@ img{ display:block; max-width:100%; }
   padding-inline:max(6vw, env(safe-area-inset-left), env(safe-area-inset-right));
 }
 
-/* ---------------------------------------------------------
-   Nav
---------------------------------------------------------- */
 nav{
   position:fixed;
   inset:0 0 auto 0;
@@ -181,9 +174,6 @@ nav a:hover::after, nav a:focus-visible::after{ right:0; }
   nav a::after{ display:none; }
 }
 
-/* ---------------------------------------------------------
-   Hero
---------------------------------------------------------- */
 .hero{
   min-height:100vh;
   min-height:100svh;
@@ -234,9 +224,6 @@ nav a:hover::after, nav a:focus-visible::after{ right:0; }
   color:var(--paper-dim);
 }
 
-/* ---------------------------------------------------------
-   Section rhythm
---------------------------------------------------------- */
 .intro, .exhibition, .pull-quote{
   padding-block:clamp(5rem, 12vh, 9rem);
 }
@@ -249,9 +236,6 @@ nav a:hover::after, nav a:focus-visible::after{ right:0; }
   margin-bottom:2.5rem;
 }
 
-/* ---------------------------------------------------------
-   About / record panel
---------------------------------------------------------- */
 .intro .container{
   display:grid;
   grid-template-columns:1.5fr 1fr;
@@ -284,9 +268,6 @@ nav a:hover::after, nav a:focus-visible::after{ right:0; }
   .intro .container{ grid-template-columns:1fr; gap:2.5rem; }
 }
 
-/* ---------------------------------------------------------
-   Exhibition — alternating spreads
---------------------------------------------------------- */
 .exhibition > .container > p{
   color:var(--paper-dim);
   max-width:60ch;
@@ -387,9 +368,6 @@ nav a:hover::after, nav a:focus-visible::after{ right:0; }
   .record{ column-gap:1.1rem; }
 }
 
-/* ---------------------------------------------------------
-   Pull quote
---------------------------------------------------------- */
 .pull-quote{
   position:relative;
   text-align:center;
@@ -429,9 +407,6 @@ nav a:hover::after, nav a:focus-visible::after{ right:0; }
   color:var(--paper-dim);
 }
 
-/* ---------------------------------------------------------
-   Footer
---------------------------------------------------------- */
 footer{
   border-top:1px solid var(--panel-line);
   padding:2.4rem max(6vw, env(safe-area-inset-left)) calc(2.4rem + env(safe-area-inset-bottom));
@@ -456,7 +431,6 @@ footer{
 .footer-credit{ min-height:44px; }
 @media (max-width:520px){ footer{ flex-direction:column; gap:.2rem; } }
 
-/* scrollbar, kept quiet and thin */
 ::-webkit-scrollbar{ width:8px; }
 ::-webkit-scrollbar-track{ background:var(--ink); }
 ::-webkit-scrollbar-thumb{ background:var(--panel); border-radius:4px; }
